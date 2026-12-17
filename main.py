@@ -12,9 +12,13 @@ CAP_CHARS = 120  # gate: UTF-8 text of 1..120 characters
 CRITERIA = ("grandma_text", "joke_lands", "voice", "single_read", "fresh")
 
 CANDIDATES = [
+    # pass 2: trimmed to under 100 chars; the hip stays as the one exact detail
+    ("grandparent-scam reversal, tight",
+     "A man called pretending to be you. He asked about my hip, so I knew it wasn't you. Love, Grandma",
+     (5, 5, 5, 5, 5)),
     ("grandparent-scam reversal",
      "A man called pretending to be you. He asked how my hip surgery went, so I knew it wasn't you. Love, Grandma",
-     (5, 5, 5, 5, 5)),
+     (5, 5, 5, 4, 5)),
     ("smartwatch at the slots",
      "My new watch says I walked 9,412 steps today. I was at the slot machines. Don't tell your mother. Love, Grandma",
      (5, 5, 5, 4, 4)),
